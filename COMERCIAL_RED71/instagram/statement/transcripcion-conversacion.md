@@ -40,7 +40,7 @@ Frase para firma de email: "Siempre la luz." La bio de Instagram admite 150 cara
 - Bio en tercera persona (faltan datos: EFTI, cursos, exposiciones, premios).
 - Versión larga (350-500 palabras), solo si hay beca o residencia.
 - Verificar la cifra "más de diez mil horas" (dato exacto y fecha de corte) antes de usarla.
-- Placa del bar Parlamento: Juanma dice que está diseñada en el workspace. No se encontró su tamaño desde la nube. Preguntar en la sesión local.
+- (Resuelto) Placa del bar Parlamento: Juanma confirma que ya está resuelta y colocada. Su medida no se llegó a ver en esta conversación; consta en el workspace local.
 
 ## 4. Conversación
 
@@ -142,6 +142,9 @@ Frase para firma de email: "Siempre la luz." La bio de Instagram admite 150 cara
 **Claude:** Reorganizó el repo en `COMERCIAL_RED71/instagram/statement/`.
 
 **Juanma:** "transcribela para que la pueda leer el director" y ruta `/Users/juanma/WORKSPACE_CLAUDE/comercial`. Este documento es esa transcripción.
+
+**Juanma (después de la transcripción):** "ya esta resuelto y la placa puesta. por estos motivos quiero tenerlo todo unificado"
+**Claude:** Marcó la placa como resuelta en el checkpoint y en esta transcripción. El motivo de unificar todo en comercial queda anotado: que una misma carpeta tenga el statement, Instagram y lo relacionado con el bar, sin tener que buscar entre sesiones.
 
 ## 5. Dónde está todo
 

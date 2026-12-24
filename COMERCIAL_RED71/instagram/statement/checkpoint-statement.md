@@ -29,7 +29,7 @@ Formato de CONTINUIDAD.md. A partir de ahora todo lo de Instagram lo lleva el de
 - [ ] Versión larga (350-500 palabras), solo si hay beca o residencia.
 - [ ] Verificar el dato "más de diez mil horas" (cifra exacta y fecha de corte) antes de usarlo en cualquier texto.
 - [ ] Instagram: la bio admite 150 caracteres como máximo. La cabecera (52 caracteres) cabe.
-- [ ] Placa del bar Parlamento: Juanma dice que está diseñada en el workspace. No se encontró su tamaño desde la nube. Se envió la pregunta a la sesión "Análisis de reels competencia y borradores" (en su ordenador) y no se leyó la respuesta. Hay que preguntarlo en la sesión local: `grep -ril parlamento ~/WORKSPACE_CLAUDE`.
+- [x] Placa del bar Parlamento: resuelta y colocada, según Juanma. La medida no consta en esta conversación; está en el workspace local.
 
 **Siguiente paso**
 Subir las fotos de muestra y revisar el hilo del statement; después, el statement de Cuaderno de Bitácora.
