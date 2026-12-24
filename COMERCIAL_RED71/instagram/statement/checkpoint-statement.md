@@ -1,6 +1,6 @@
 # CHECKPOINT — Statement de autor (manulafuentephoto)
 
-Formato de CONTINUIDAD.md, listo para copiar al workspace (por ejemplo `fotografia/` o `comercial/`). El texto vigente está en `statement-manulafuentephoto.md`, sección 2c.
+Formato de CONTINUIDAD.md. A partir de ahora todo lo de Instagram lo lleva el departamento comercial (proyecto COMERCIAL RED71), así que este material vive en `COMERCIAL_RED71/instagram/statement/`. El texto vigente está en `statement-manulafuentephoto.md`, sección 2c.
 
 ### CHECKPOINT — Statement de autor cerrado, resto pendiente ⏸
 
@@ -19,6 +19,7 @@ Formato de CONTINUIDAD.md, listo para copiar al workspace (por ejemplo `fotograf
 
 **Estado**
 - Repo `RedSetentayUno/Ideas`, rama `claude/statement-manulafuentephoto`. La rama principal está vacía (sin commits), así que hay que clonar o hacer checkout de esa rama.
+- Instagram pasa a comercial: este checkpoint debe copiarse a la `CONTINUIDAD.md` de COMERCIAL RED71. El statement de Cuaderno de Bitácora y la bio siguen siendo de fotografía, pero se usan en el perfil de Instagram.
 - Frase para firma de email: "Siempre la luz." (suya, de su texto de la web).
 
 **Pendiente**
